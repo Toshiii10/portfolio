@@ -87,35 +87,80 @@
     <!-- CHANGE THIS LINE: Set to md:grid-cols-2 instead of 3 -->
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         
-        <!-- Project Luntian (Since it is md:col-span-2, it now takes the full 100% width) -->
-        <div data-aos="fade-up" class="md:col-span-2 group relative bg-zinc-900/40 backdrop-blur-md border border-white/10 rounded-3xl p-8 overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(52,211,153,0.1)] hover:border-white/20 flex flex-col justify-between">
+        <!-- Project Luntian (Full Width) -->
+        <div data-aos="fade-up" class="md:col-span-2 group relative bg-zinc-900/40 backdrop-blur-md border border-white/10 rounded-3xl p-8 overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(52,211,153,0.1)] hover:border-white/20">
                     <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                     
-                    <div class="relative z-10">
-                        <div class="inline-block px-3 py-1 mb-4 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-mono tracking-widest uppercase">
-                            Embedded System Research
+                    <div class="relative z-10 flex flex-col lg:flex-row gap-8 items-center">
+                        <div class="flex-1">
+                            <div class="inline-block px-3 py-1 mb-4 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-mono tracking-widest uppercase">
+                                Embedded System Research
+                            </div>
+                            
+                            <h3 class="text-3xl font-bold text-zinc-100 tracking-tight mb-2">Project Luntian</h3>
+                            <p class="text-zinc-400 font-medium mb-6">A Micro-Forest Guardian For Mango Seedling Protection And Monitoring</p>
+                            
+                            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                                <ul class="text-sm text-zinc-400 space-y-2 list-disc list-outside ml-4">
+                                    <li>Autonomous, off-grid ESP32 embedded system to reduce seedling mortality in mango reforestation.</li>
+                                    <li>Capacitive soil moisture sensor & relay-controlled water pump for threshold-based automated irrigation.</li>
+                                </ul>
+                                <ul class="text-sm text-zinc-400 space-y-2 list-disc list-outside ml-4">
+                                    <li>PIR motion sensor with buzzer and LED for localized animal intrusion deterrence.</li>
+                                    <li>Scheduled UV-light electric bug zapper to mitigate nocturnal flying pests near seedlings.</li>
+                                </ul>
+                            </div>
+                            
+                            <!-- Tech Stack Pills -->
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">C++</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">ESP32</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">Sensors</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">Hardware Logic</span>
+                            </div>
                         </div>
-                        
-                        <h3 class="text-3xl font-bold text-zinc-100 tracking-tight mb-2">Project Luntian</h3>
-                        <p class="text-zinc-400 font-medium mb-6">A Micro-Forest Guardian For Mango Seedling Protection And Monitoring</p>
-                        
-                        <div class="grid md:grid-cols-2 gap-6 mb-8">
-                            <ul class="text-sm text-zinc-400 space-y-2 list-disc list-outside ml-4">
-                                <li>Autonomous, off-grid ESP32 embedded system to reduce seedling mortality in mango reforestation.</li>
-                                <li>Capacitive soil moisture sensor & relay-controlled water pump for threshold-based automated irrigation.</li>
-                            </ul>
-                            <ul class="text-sm text-zinc-400 space-y-2 list-disc list-outside ml-4">
-                                <li>PIR motion sensor with buzzer and LED for localized animal intrusion deterrence.</li>
-                                <li>Scheduled UV-light electric bug zapper to mitigate nocturnal flying pests near seedlings.</li>
-                            </ul>
+
+                        <div class="w-full lg:w-80 h-64 shrink-0 overflow-hidden rounded-2xl border border-zinc-800 group-hover:border-emerald-500/40 transition-colors">
+                            <img src="assets/images/luntian-prototype.jpg" alt="Project Luntian Prototype" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         </div>
-                        
-                        <!-- Tech Stack Pills -->
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">C++</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">ESP32</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">Sensors</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">Hardware Logic</span>
+                    </div>
+                </div>
+
+        <!-- HydroTrack (Full Width) -->
+        <div data-aos="fade-up" data-aos-delay="100" class="md:col-span-2 group relative bg-zinc-900/40 backdrop-blur-md border border-white/10 rounded-3xl p-8 overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(52,211,153,0.1)] hover:border-white/20">
+                    <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    
+                    <div class="relative z-10 flex flex-col lg:flex-row gap-8 items-center">
+                        <div class="flex-1">
+                            <div class="inline-block px-3 py-1 mb-4 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 text-xs font-mono tracking-widest uppercase">
+                                Embedded & IoT Project
+                            </div>
+                            
+                            <h3 class="text-3xl font-bold text-zinc-100 tracking-tight mb-2">HydroTrack</h3>
+                            <p class="text-zinc-400 font-medium mb-6">Smart Water Flow & Distribution Monitoring System</p>
+                            
+                            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                                <ul class="text-sm text-zinc-400 space-y-2 list-disc list-outside ml-4">
+                                    <li>Pressurized PVC pipeline testbed with dual manual valves and inline flow sensing.</li>
+                                    <li>Automated water pumping and flow tracking using a 12V diaphragm pump and microcontroller control unit.</li>
+                                </ul>
+                                <ul class="text-sm text-zinc-400 space-y-2 list-disc list-outside ml-4">
+                                    <li>Real-time monitoring of water consumption and flow rate across distribution lines.</li>
+                                    <li>Compact enclosed electronics module designed for reliable hardware testing and deployment.</li>
+                                </ul>
+                            </div>
+                            
+                            <!-- Tech Stack Pills -->
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">IoT</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">Water Flow Sensor</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">12V Pump</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono">Embedded Systems</span>
+                            </div>
+                        </div>
+
+                        <div class="w-full lg:w-80 h-64 shrink-0 overflow-hidden rounded-2xl border border-zinc-800 group-hover:border-cyan-500/40 transition-colors">
+                            <img src="assets/images/hydrotrack-project.jpg" alt="HydroTrack Prototype" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         </div>
                     </div>
                 </div>
